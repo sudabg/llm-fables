@@ -20,30 +20,39 @@ features:
   - icon: 🔦
     title: Attention & Transformer
     details: 自注意力、多头注意力、掩码语言建模、旋转位置编码
+    link: /fables/attention/
   - icon: 📈
     title: Scaling Laws
     details: 缩放定律、Chinchilla、少样本学习、合成数据
+    link: /fables/scaling/
   - icon: 🏗️
     title: Architecture
     details: 开源权重、统一思考模式、高效注意力
+    link: /fables/architecture/
   - icon: 🧠
     title: Mixture of Experts
     details: 稀疏激活、Mixtral、Switch Transformer
+    link: /fables/moe/
   - icon: ⚖️
     title: Alignment
     details: RLHF、InstructGPT、DPO
+    link: /fables/alignment/
   - icon: 🤔
     title: Reasoning & Agents
     details: CoT、ReAct、DeepSeek-R1、工具使用
+    link: /fables/reasoning/
   - icon: 💾
     title: Memory & Retrieval
     details: RAG、长上下文、KV Cache
+    link: /fables/memory/
   - icon: 🔍
     title: Interpretability
     details: 柏拉图表示、单语义特征提取
+    link: /fables/interpretability/
   - icon: 🔧
     title: Training
     details: 小模型训练、Pathways、分布式训练
+    link: /fables/training/
 ---
 
 ## 关于本项目

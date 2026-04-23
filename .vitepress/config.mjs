@@ -20,6 +20,7 @@ export default defineConfig({
         "text": "🔦 Attention & Transformer",
         "collapsed": false,
         "items": [
+            { "text": "📑 分类概览", "link": "/fables/attention/" },
             { "text": "灯塔网络", "link": "/fables/attention/01-the-lighthouse-network" },
             { "text": "制图师公会", "link": "/fables/attention/02-the-cartographers-guild" },
             { "text": "蒙面书记官", "link": "/fables/attention/03-the-masked-scribe" },
@@ -30,6 +31,7 @@ export default defineConfig({
         "text": "📈 Scaling Laws",
         "collapsed": false,
         "items": [
+            { "text": "📑 分类概览", "link": "/fables/scaling/" },
             { "text": "炼金术士的配方", "link": "/fables/scaling/01-the-alchemists-formula" },
             { "text": "饥饿的巨人", "link": "/fables/scaling/02-the-starving-giant" },
             { "text": "一次之书", "link": "/fables/scaling/03-the-library-of-one-shot" },
@@ -40,6 +42,7 @@ export default defineConfig({
         "text": "🏗️ Architecture",
         "collapsed": false,
         "items": [
+            { "text": "📑 分类概览", "link": "/fables/architecture/" },
             { "text": "开放之塔", "link": "/fables/architecture/01-the-open-tower" },
             { "text": "双思贤者", "link": "/fables/architecture/02-the-dual-minded-sage" },
             { "text": "记忆溪流", "link": "/fables/architecture/03-the-memory-stream" }
@@ -49,6 +52,7 @@ export default defineConfig({
         "text": "🧠 Mixture of Experts",
         "collapsed": false,
         "items": [
+            { "text": "📑 分类概览", "link": "/fables/moe/" },
             { "text": "专家议会", "link": "/fables/moe/01-the-council-of-specialists" },
             { "text": "八重门", "link": "/fables/moe/02-the-eightfold-gate" },
             { "text": "交换机", "link": "/fables/moe/03-the-switchboard" }
@@ -58,6 +62,7 @@ export default defineConfig({
         "text": "⚖️ Alignment",
         "collapsed": false,
         "items": [
+            { "text": "📑 分类概览", "link": "/fables/alignment/" },
             { "text": "对齐熔炉", "link": "/fables/alignment/01-the-alignment-forge" },
             { "text": "三阶段试炼", "link": "/fables/alignment/02-the-three-staged-trial" },
             { "text": "直道", "link": "/fables/alignment/03-the-direct-path" }
@@ -67,6 +72,7 @@ export default defineConfig({
         "text": "🤔 Reasoning & Agents",
         "collapsed": false,
         "items": [
+            { "text": "📑 分类概览", "link": "/fables/reasoning/" },
             { "text": "推理迷宫", "link": "/fables/reasoning/01-the-reasoning-labyrinth" },
             { "text": "推理之线", "link": "/fables/reasoning/02-the-thread-of-reason" },
             { "text": "思行循环", "link": "/fables/reasoning/03-the-think-act-cycle" },
@@ -78,6 +84,7 @@ export default defineConfig({
         "text": "💾 Memory & Retrieval",
         "collapsed": false,
         "items": [
+            { "text": "📑 分类概览", "link": "/fables/memory/" },
             { "text": "外置书库", "link": "/fables/memory/01-the-external-library" },
             { "text": "延展画布", "link": "/fables/memory/02-the-extended-canvas" }
         ]
@@ -86,6 +93,7 @@ export default defineConfig({
         "text": "🔍 Interpretability",
         "collapsed": false,
         "items": [
+            { "text": "📑 分类概览", "link": "/fables/interpretability/" },
             { "text": "汇聚之镜", "link": "/fables/interpretability/01-the-converging-mirrors" },
             { "text": "单语义透镜", "link": "/fables/interpretability/02-the-monosemantic-lenses" }
         ]
@@ -94,6 +102,7 @@ export default defineConfig({
         "text": "🔧 Training",
         "collapsed": false,
         "items": [
+            { "text": "📑 分类概览", "link": "/fables/training/" },
             { "text": "小熔炉", "link": "/fables/training/01-the-small-forge" },
             { "text": "路径编织者", "link": "/fables/training/02-the-pathways-weaver" }
         ]
