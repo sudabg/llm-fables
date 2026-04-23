@@ -59,6 +59,11 @@ features:
 
 **LLM Fables** 是一个开源教育项目，将大语言模型（LLM）的核心论文与技术概念转化为古老风格的寓言故事。每则寓言都遵循"延迟揭示"原则——读者在故事的前半段沉浸在虚构世界中，直到结尾才恍然大悟：原来这是关于 Transformer、RLHF、MoE 或 RAG 的隐喻。
 
+### 📥 下载电子书
+
+- [PDF 版](site/llm-fables.pdf) — 适合打印和离线阅读
+- [EPUB 版](site/llm-fables.epub) — 适合电子书和手机阅读
+
 ### 如何阅读
 
 - 按侧边栏分类浏览，从基础的 Attention 到前沿的 Reasoning Agents

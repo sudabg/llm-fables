@@ -13,6 +13,7 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Fables', link: '/fables/attention/01-the-lighthouse-network' },
+      { text: 'English', link: '/fables/en/' },
       { text: 'GitHub', link: 'https://github.com/sudabg/llm-fables' }
     ],
     sidebar: [
