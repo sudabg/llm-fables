@@ -1,0 +1,14 @@
+{
+  "name": "llm-fables",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Learn LLM concepts through allegorical stories",
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  },
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  }
+}
