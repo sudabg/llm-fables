@@ -61,8 +61,8 @@ features:
 
 ### 📥 下载电子书
 
-- [PDF 版](site/llm-fables.pdf) — 适合打印和离线阅读
-- [EPUB 版](site/llm-fables.epub) — 适合电子书和手机阅读
+- [PDF 版](llm-fables.pdf) — 适合打印和离线阅读
+- [EPUB 版](llm-fables.epub) — 适合电子书和手机阅读
 
 ### 如何阅读
 
